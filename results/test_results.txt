@@ -1,0 +1,18 @@
+train: 4708 images, 1214 normal, 3494 pneumonia
+val: 524 images, 135 normal, 389 pneumonia
+test: 624 images, 234 normal, 390 pneumonia
+
+Always pneumonia                accuracy 0.625  sensitivity 1.000  specificity 0.000
+Logistic regression (C=1.0)     accuracy 0.845  sensitivity 0.982  specificity 0.615
+CNN seed 0 (best epoch 27)      accuracy 0.859  sensitivity 0.990  specificity 0.641
+CNN seed 1 (best epoch 29)      accuracy 0.851  sensitivity 0.990  specificity 0.620
+CNN seed 2 (best epoch 29)      accuracy 0.853  sensitivity 0.990  specificity 0.624
+CNN seed 3 (best epoch 28)      accuracy 0.869  sensitivity 0.979  specificity 0.684
+CNN seed 4 (best epoch 19)      accuracy 0.865  sensitivity 0.987  specificity 0.662
+
+CNN over 5 seeds (mean +/- std):
+  accuracy: 0.859 +/- 0.007
+  sensitivity: 0.987 +/- 0.004
+  specificity: 0.646 +/- 0.024
+
+CNN parameters: 60289
